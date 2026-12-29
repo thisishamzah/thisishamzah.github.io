@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Hamzah Nazir</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Hamzah Nazir, Data Analyst and Data Engineer. Data warehouses in Microsoft Fabric and BigQuery, and the dashboards people use to decide.">
+<meta property="og:title" content="Hamzah Nazir, Data Analyst & Data Engineer">
+<meta property="og:description" content="Data warehouses in Microsoft Fabric and BigQuery, and the dashboards people use to decide.">
+<meta name="theme-color" content="#08222a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 9 9' shape-rendering='crispEdges'%3E%3Cpath fill='%2308222a' d='M0 0h9v9H0z'/%3E%3Cpath fill='%23d98a55' d='M1 6h2v2H1z'/%3E%3Cpath fill='%23cfdde2' d='M4 4h2v4H4z'/%3E%3Cpath fill='%23ffd057' d='M7 1h1v7H7z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Jersey+10&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#about">Skip to content</a>
+
+<header class="nav">
+  <a class="logo" href="#top">Hamzah</a>
+  <nav aria-label="Main">
+    <a href="#about">About</a><a href="#journey">Journey</a><a href="#rail">Dutch rail</a><a href="#case">Steam</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="top">
+  <div class="intro">
+    <p class="prompt"><span id="typed">select * from hamzah;</span><i></i></p>
+    <h1>Hamzah<br>Nazir</h1>
+    <p class="role">Data Analyst &amp; Data Engineer</p>
+    <p class="lede">I turn ERP, HR and finance data into warehouses people trust and dashboards they decide with.</p>
+    <p class="cta"><a class="btn" href="#rail">See the Dutch rail case study</a><a class="btn ghost" href="#contact">Get in touch</a></p>
+  </div>
+  <div class="flow">
+    <canvas id="flow" role="img" aria-label="Animation: messy rows enter on the left, pass through bronze and silver layers where bad rows are flagged and dropped, and build up tidy gold bars for six business domains."></canvas>
+    <div class="readout">
+      <span>Rows in <b id="rIn">0</b></span><span>Flagged <b id="rBad">0</b></span><span>In gold <b id="rOut">0</b></span>
+      <button id="mess" type="button">Send a messy batch</button>
+    </div>
+    <p class="fine">A simulation of a medallion pipeline, the pattern behind the warehouses I build.</p>
+  </div>
+</section>
+
+<section class="band" id="about">
+  <h2>The question comes before the query</h2>
+  <div class="two">
+    <div class="prose">
+      <p>I have nearly five years of experience in data, and two degrees in psychology. The second part shapes the first: before I model anything, I want to know which decision it is for.</p>
+      <p>I have built data warehouses in <b>Microsoft Fabric</b> and <b>Google BigQuery</b>, the pipelines that fill them, and the <b>Power BI</b> and <b>Looker</b> dashboards on top. I started out as a technical recruiter, moved into data at Swisscom, and have worked across telecom, blockchain and pharma since.</p>
+      <p>Away from work you will find me playing padel, taking photos, lifting weights or reading up on AI and crypto.</p>
+    </div>
+    <dl class="facts">
+      <div><dt>Now</dt><dd>Data Analyst &amp; Data Engineer at Eureco-Pharma, Ridderkerk</dd></div>
+      <div><dt>Languages</dt><dd>English (native), Dutch</dd></div>
+      <div><dt>Studied</dt><dd>MSc and BSc in Psychology, University of Groningen</dd></div>
+    </dl>
+  </div>
+  <ul class="figures">
+    <li><b>8 weeks</b>to build Eureco-Pharma’s first central data warehouse</li>
+    <li><b>120+</b>people using the dashboards I designed at Chainlink Labs</li>
+    <li><b>70%+</b>less manual HR reporting after those dashboards and a Visier rollout</li>
+    <li><b>10+ hours</b>a week saved by replacing Excel finance reports with pipelines</li>
+  </ul>
+</section>
+
+<section class="band deep" id="journey">
+  <h2>From people, to people data, to data</h2>
+  <div class="gantt" id="gantt" aria-hidden="true"></div>
+
+  <article class="job">
+    <header><h3>Data Analyst &amp; Data Engineer</h3><p>Eureco-Pharma, pharmaceutical wholesaler</p><p class="when">Oct 2026 to now, Ridderkerk</p></header>
+    <ul>
+      <li>Built the company’s first central data warehouse in Microsoft Fabric in 8 weeks, bringing 6 business domains from Dynamics 365 Business Central into one source of truth.</li>
+      <li>Wrote a reusable PySpark and Spark SQL layer that moves 18 tables from bronze to silver every hour, with audit timestamps and quality flags. It saves 5 hours of manual refreshes a week.</li>
+      <li>Built one Power BI semantic model and 5+ dashboards on stock, margins, orders and warehouse runtime, so 5 departments share the same KPI definitions.</li>
+      <li>Modelled supplier lead times, stock movements, and batch and expiry dates into one view for purchasing and logistics.</li>
+    </ul>
+  </article>
+  <article class="job">
+    <header><h3>People Data Analyst</h3><p>Chainlink Labs, blockchain infrastructure</p><p class="when">Jan 2025 to Jul 2026, remote</p></header>
+    <ul>
+      <li>Designed the BigQuery warehouse for people, finance and operational data: 30+ tables, used by 7+ teams.</li>
+      <li>Built pipelines from 7+ sources, including Workday, Ashby and Lattice, with Fivetran, Cloud Run and Databricks.</li>
+      <li>Set up 20 automated checks that catch data problems before they reach a dashboard.</li>
+      <li>Designed 14+ dashboards for 120+ users and led the Visier rollout, so HR and leadership could answer their own questions.</li>
+      <li>Analysed attrition and organisational structure. The work shaped a stronger retention programme and a leaner organisation.</li>
+      <li>Built 2 AI agents on top of the warehouse with Model Context Protocol, one on Claude and one on Gemini.</li>
+    </ul>
+  </article>
+  <article class="job">
+    <header><h3>Data Analyst</h3><p>Swisscom, telecommunications and IT</p><p class="when">Jan 2022 to Jan 2025, Rotterdam</p></header>
+    <ul>
+      <li>Product Owner for the data warehouse, turning requests from 9+ stakeholder groups into one source teams relied on.</li>
+      <li>Delivered 20+ dashboards and reports in Power BI and Tableau.</li>
+      <li>Automated ingestion from Excel, APIs and PostgreSQL, saving 10+ hours a month.</li>
+      <li>Mentored 4 junior analysts until they fully owned the team’s dashboards.</li>
+    </ul>
+  </article>
+  <article class="job">
+    <header><h3>Technical Recruiter</h3><p>Your Talent Agency, then Swisscom</p><p class="when">Apr 2021 to Jan 2022, Amsterdam and Rotterdam</p></header>
+    <ul><li>Ran full-cycle recruitment for IT and software roles, first for clients and then in-house.</li></ul>
+  </article>
+  <article class="job">
+    <header><h3>Psychology, BSc and MSc</h3><p>University of Groningen</p><p class="when">2015 to 2020, Groningen</p></header>
+    <ul><li>Master’s in Work, Organizational and Personnel Psychology (2019 to 2020), after a bachelor’s in Psychology (2015 to 2019).</li></ul>
+  </article>
+</section>
+
+<section class="band rail" id="rail">
+  <h2>What makes Dutch trains late?</h2>
+  <p class="big">I put every train stop of 2025 next to the disruptions NS announced and the weather at that hour. Disruptions mostly cancel trains rather than delay them.</p>
+  <p class="cta"><a class="btn" href="https://github.com/thisishamzah/Dutch-rail-analysis">View the code on GitHub</a></p>
+  <ul class="figures">
+    <li><b>21.5 million</b>train stops, joined to 6,676 disruptions and hourly KNMI weather</li>
+    <li><b>4.5%</b>of the stops that were made were five minutes late or more</li>
+    <li><b>5.7%</b>of all planned stops were cancelled</li>
+    <li><b>30 checks</b>run with every dbt build, on DuckDB, before Power BI reads a table</li>
+  </ul>
+
+  <h3 class="lead">While a disruption lasts, one in four planned stops is cancelled</h3>
+  <p>Each square is one of 100 planned stops at the affected stations. “Normal” is the same station, month, hour and part of the week without a disruption.</p>
+  <p class="key"><span><i class="ok"></i>On time</span><span><i class="late"></i>Five minutes late or more</span><span><i class="gone"></i>Cancelled</span></p>
+  <div class="waffles" id="waffles"></div>
+
+  <div class="pair">
+    <div>
+      <h3>Rain makes trains late, snow hardly does</h3>
+      <p>Share of stops that were late, against dry hours at the same station and time.</p>
+      <p class="key"><i class="a"></i>In this weather<i class="b"></i>When dry</p>
+      <div class="bars" id="wet"></div>
+      <p>Rain is the clearest effect. Heat looks worst, but it is mostly one day, 1 July. Severe frost had too few days to tell.</p>
+    </div>
+    <div>
+      <h3>The south and east wait longest</h3>
+      <p>Share of stops that were late: the two highest stations, then four of the largest.</p>
+      <div class="bars" id="stations"></div>
+      <h3 class="second">Intercities are late twice as often as Sprinters</h3>
+      <p>Share of NS trains that were late at their last stop.</p>
+      <div class="bars" id="types"></div>
+    </div>
+  </div>
+
+  <div class="limits">
+    <h3>What this cannot tell you</h3>
+    <p>These are comparisons, not proof of cause: they do not account for how busy trains were or for work on the track. The numbers count trains, not passengers, and the source does not list every station a disruption affects. June includes four NS strike days, which hold 9% of the year’s cancelled stops.</p>
+    <p class="fine">Data: Rijden de Treinen (CC BY 4.0) and KNMI. Neither is involved in this project.</p>
+  </div>
+</section>
+
+<section class="band light" id="case">
+  <h2>What do big Steam games share?</h2>
+  <p class="big">I compared two and a half years of player counts for 2,000 Steam apps. Games that support mods or come in ten or more languages are more often among the biggest, and paid games keep more of their players than free ones.</p>
+  <ol class="pipe">
+    <li><b>10 CSV files</b>Players per hour and per day, prices and store data</li>
+    <li><b>9 staging models</b>Clean names and types, one row per genre, tag or language</li>
+    <li><b>11 marts</b>A star schema, plus one table for data science</li>
+    <li><b>Power BI and Python</b>A four-page dashboard and a regression model</li>
+  </ol>
+  <p class="note">Built with dbt on DuckDB, which handles the 23 million hourly rows on a laptop. Every build runs 37 data checks.</p>
+
+  <div class="chart">
+    <div class="say">
+      <h3>What draws players does not always keep them</h3>
+      <p>Each square is a player tag. PvP games are often big, but the typical one has 71% of its players a year later. For moddable games that is 93%.</p>
+      <label for="tag">Find a tag</label>
+      <select id="tag"></select>
+      <p class="tagout" id="tagout" aria-live="polite"></p>
+    </div>
+    <svg id="scatter" role="img" aria-label="Scatter plot of 75 Steam player tags: share of games in the top 500 against share of players kept after a year."></svg>
+  </div>
+
+  <div class="pair">
+    <div>
+      <h3>About half of a discount’s gain stays</h3>
+      <p>Median change in players against the two weeks before, by size of discount.</p>
+      <p class="key"><i class="a"></i>During the discount<i class="b"></i>Two weeks after</p>
+      <div class="bars" id="disc"></div>
+    </div>
+    <div>
+      <h3>At the same price, languages still count</h3>
+      <p>Share of paid games in the top 500, by list price.</p>
+      <p class="key"><i class="a"></i>Ten or more languages<i class="b"></i>Fewer than ten</p>
+      <div class="bars" id="lang"></div>
+    </div>
+  </div>
+
+  <div class="limits">
+    <h3>What this cannot tell you</h3>
+    <p>The apps were chosen because they were popular in December 2017, so the data shows what popular games share, not why others failed. There is no revenue in it: success here means players. Tags are compared only between games that have all 20, because popular games collect more tags.</p>
+  </div>
+</section>
+
+<section class="band" id="skills">
+  <h2>Tools, and where I used them</h2>
+  <div class="filter" id="filter" role="group" aria-label="Show skills used at"></div>
+  <div class="skills" id="skillset"></div>
+  <p class="certs"><b>DataCamp certificates</b> Associate Data Engineer in Databricks, Data Analyst in Databricks, dbt, Intermediate SQL, BigQuery</p>
+</section>
+
+<section class="band deep" id="projects">
+  <h2>Things I make on my own time</h2>
+  <article class="project">
+    <div>
+      <h3>Edgewise</h3>
+      <p>An Android panel that opens from the edge of the screen, for using a big phone with one hand. It searches apps, contacts, files and settings, and carries out what you type: “timer 5 min tea”, “train to Utrecht”, “100 euro to dollar”.</p>
+      <p>It understands English and Dutch, has no server and does no tracking. Written in Kotlin, largely with AI coding tools, and open source under GPL-3.0.</p>
+      <p class="cta"><a class="btn" href="https://github.com/thisishamzah/edgewise">View on GitHub</a><a class="btn ghost" href="https://github.com/thisishamzah/edgewise/releases">Download</a></p>
+    </div>
+    <div class="phones">
+      <img src="img/home.jpg" alt="The Edgewise panel with pinned apps above a search field" width="560" height="796">
+      <img src="img/trip.jpg" alt="Edgewise offering public transport directions after typing train to utrecht" width="560" height="572">
+      <img src="img/currency.jpg" alt="Edgewise converting 100 euro to dollars" width="560" height="572">
+    </div>
+  </article>
+</section>
+</main>
+
+<footer class="band gold" id="contact">
+  <h2>Have data nobody trusts yet?</h2>
+  <p class="big">I would like to hear about it.</p>
+  <ul class="links">
+    <li><a href="mailto:hamzahnazir25@gmail.com"><span>Email</span>hamzahnazir25@gmail.com</a></li>
+    <li><a href="https://www.linkedin.com/in/hamzahnazir"><span>LinkedIn</span>in/hamzahnazir</a></li>
+    <li><a href="https://github.com/thisishamzah"><span>GitHub</span>thisishamzah</a></li>
+  </ul>
+  <p class="fine">© 2026 Hamzah Nazir</p>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>
