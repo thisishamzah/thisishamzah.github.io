@@ -104,11 +104,11 @@ if (!still) {
 
 /* Timeline, in decimal years */
 {
-  const FROM = 2015, TO = 2027, at = y => (y - FROM) / (TO - FROM) * 100;
-  const items = [['BSc Psychology', 2015, 2019, 'edu'], ['MSc Psychology', 2019, 2020, 'edu'], ['Technical Recruiter', 2021.25, 2022.05, ''],
+  const FROM = 2019, TO = 2027, at = y => (y - FROM) / (TO - FROM) * 100;
+  const items = [['MSc Psychology', 2019, 2020, 'edu'], ['Technical Recruiter', 2021.25, 2022.05, ''],
     ['Swisscom', 2022, 2025.05, ''], ['Chainlink Labs', 2025, 2026.58, ''], ['Eureco-Pharma', 2026.75, 2027, 'now']];
-  $('gantt').innerHTML = '<div class="axis">' + [2015, 2017, 2019, 2021, 2023, 2025].map(y => `<span style="left:${at(y)}%">${y}</span>`).join('') + '</div>' +
-    items.map(([n, a, b, c]) => `<div class="${c}"><i style="left:${at(a)}%;width:${at(b) - at(a)}%"></i><span style="${a > 2020 ? `right:${100 - at(a)}%;margin-right:10px` : `left:${at(b)}%;margin-left:10px`}">${n}</span></div>`).join('');
+  $('gantt').innerHTML = '<div class="axis">' + [2019, 2021, 2023, 2025].map(y => `<span style="left:${at(y)}%">${y}</span>`).join('') + '</div>' +
+    items.map(([n, a, b, c]) => `<div class="${c}"><i style="left:${at(a)}%;width:${at(b) - at(a)}%"></i><span style="${a > 2021.5 ? `right:${100 - at(a)}%;margin-right:10px` : `left:${at(b)}%;margin-left:10px`}">${n}</span></div>`).join('');
 }
 
 /* Tags: draws players against keeps players */
