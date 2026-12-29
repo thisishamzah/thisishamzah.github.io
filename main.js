@@ -169,7 +169,7 @@ if (!still) {
   const WHERE = [['', 'Everything'], ['E', 'Eureco-Pharma'], ['C', 'Chainlink Labs'], ['S', 'Swisscom'], ['P', 'Own projects']];
   const SKILLS = {
     'Platforms and pipelines': [['Microsoft Fabric', 'E'], ['Google BigQuery', 'C'], ['Databricks', 'C'], ['Dataform', 'C'], ['Fivetran', 'C'], ['Google Cloud Run', 'C'], ['PostgreSQL', 'S'], ['dbt', 'P'], ['DuckDB', 'P'], ['REST APIs', 'CS']],
-    'Languages': [['SQL', 'ECSP'], ['Python', 'ECSP'], ['PySpark', 'E'], ['Spark SQL', 'E'], ['Pandas and NumPy', 'S'], ['DAX', 'ES'], ['Power Query (M)', 'ES'], ['Kotlin', 'P']],
+    'Languages and frameworks': [['SQL', 'ECSP'], ['Python', 'ECSP'], ['PySpark', 'E'], ['Spark SQL', 'E'], ['Pandas and NumPy', 'S'], ['DAX', 'ES'], ['Power Query (M)', 'ES'], ['Kotlin', 'P'], ['Jetpack Compose', 'P']],
     'Dashboards': [['Power BI', 'ECSP'], ['Looker', 'C'], ['Tableau', 'S'], ['Tableau Prep', 'S'], ['Visier', 'C'], ['Excel', 'S']],
     'Modelling and governance': [['Medallion architecture', 'EC'], ['Star schemas', 'P'], ['Semantic models', 'E'], ['Data quality checks', 'ECSP'], ['Data governance', 'CS'], ['GDPR', 'S'], ['Data Vault', '']],
     'AI and automation': [['AI agents', 'C'], ['Model Context Protocol', 'C'], ['Claude and Gemini APIs', 'C'], ['n8n', 'C'], ['Zapier', 'C'], ['LangChain', ''], ['AI coding tools', 'P']],
